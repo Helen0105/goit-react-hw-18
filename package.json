@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://helen0105.github.io/goit-react-hooks-useContext-useRef-hw-18/",
+  "homepage": "https://helen0105.github.io/goit-react-hw-18/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
