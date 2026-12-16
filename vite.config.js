@@ -8,5 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
- base: '/goit-react-hw-18/',
+base: "/goit-react-hooks-useContext-useRef-hw-18/",
 })
