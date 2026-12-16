@@ -27,6 +27,8 @@ function App() {
   //   setNumber(event.target.value);
   // };
 
+
+
   const handleFilterChange = (event) => {
     setFilter(event.target.value);
   };
@@ -37,7 +39,7 @@ function App() {
 
   return (
     <>
-      <h1>Phonebook</h1>
+      <h1>Phonebook 2</h1>
 
       <ContactForm />
 
